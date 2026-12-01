@@ -84,3 +84,4 @@ zstd = "0.14.3"
 
 [patch.crates-io]
 atomic_enum = { git = "https://github.com/brain0/atomic_enum.git", rev = "baea45a" }
+test-cdylib = { git = "https://github.com/asomers/test-cdylib", rev = "02dc1e5cee65929504e208049f4677553055e056" }
